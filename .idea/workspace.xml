@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dc3b70b0-672e-4aca-875a-c30f8a951bd2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Order.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderConsumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/OrderConsumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderConsumerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/OrderConsumerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/OrderGenerator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderGeneratorTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/OrderGeneratorTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderProducer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/OrderProducer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderProducerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/OrderProducerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/OrderStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/OrderType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderTypeEnum.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/OrderTypeEnum.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/OrderValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OrderValidatorTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/OrderValidatorTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Validate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Validate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/task-manager.iml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "soimhleb"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/soimhleb/task-manager.git",
+    "accountId": "5213b4c5-07a1-4e6c-9a74-d3c67a48ca3c"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3Dvzi6dDAPNf4snSiX2WxVPVXD4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.All in task-manager.executor": "Coverage",
+    "JUnit.OrderConsumerTest.executor": "Coverage",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "task-manager",
+    "settings.editor.selected.configurable": "configurable.group.language"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\User\IdeaProjects\task-manager\src\main\java" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="All in task-manager" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="task-manager" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.All in task-manager" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dc3b70b0-672e-4aca-875a-c30f8a951bd2" name="Changes" comment="" />
+      <created>1779177459646</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779177459646</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/task_manager$All_in_task_manager.ic" NAME="All in task-manager Coverage Results" MODIFIED="1779178792910" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/task_manager$OrderConsumerTest.ic" NAME="OrderConsumerTest Coverage Results" MODIFIED="1779178465807" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>
