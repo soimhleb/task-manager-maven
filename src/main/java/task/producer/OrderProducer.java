@@ -1,3 +1,8 @@
+package task.producer;
+
+import task.generator.OrderGenerator;
+import task.model.Order;
+
 import java.util.concurrent.BlockingQueue;
 
 public class OrderProducer implements Runnable {
@@ -9,13 +14,13 @@ public class OrderProducer implements Runnable {
         int produced = 0;
         try {
             while (produced < maxOrders) {
-                Order o = OrderGenerator.generate();
+                Order order = OrderGenerator.generate();
 
                 System.out.println(
-                        "Producer создал заказ: " + o.getId()
+                        "Producer создал заказ: " + order.getId()
                 );
 
-                queue.put(o);
+                queue.put(order);
                 produced++;
                 Thread.sleep(500);
             }

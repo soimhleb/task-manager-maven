@@ -1,5 +1,8 @@
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
+import task.model.Order;
+import task.model.OrderTypeEnum;
+import task.validation.OrderValidator;
 
 class OrderValidatorTest {
     @Test

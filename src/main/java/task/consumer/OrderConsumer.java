@@ -1,3 +1,8 @@
+package task.consumer;
+
+import task.validation.OrderValidator;
+import task.model.Order;
+import task.model.OrderStatus;
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -21,46 +26,46 @@ public class OrderConsumer implements Runnable {
     public void run() {
         try {
             while (true) {
-                Order o = queue.take();
+                Order order = queue.take();
 
-                if (o.getId() == -1L) {
+                if (order.getId() == -1L) {
                     System.out.println(name + " завершён");
                     break;
                 }
 
-                System.out.println(name + " взял заказ: " + o.getId());
+                System.out.println(name + " взял заказ: " + order.getId());
 
-                boolean ok;
+                boolean isValid;
 
                 try {
-                    ok = OrderValidator.validate(o);
+                    isValid = OrderValidator.validate(order);
                 } catch (IllegalAccessException e) {
                     System.err.println(
                             "Ошибка доступа при валидации: "
                                     + e.getMessage()
                     );
-                    ok = false;
+                    isValid = false;
                 }
 
-                if (ok) {
+                if (isValid) {
                     Thread.sleep(1000);
 
-                    o.setStatus(OrderStatus.PROCESSED);
+                    order.setStatus(OrderStatus.PROCESSED);
 
-                    processed.put(o.getId(), o);
+                    processed.put(order.getId(), order);
 
                     System.out.println(
-                            name + " обработал заказ: " + o.getId()
+                            name + " обработал заказ: " + order.getId()
                     );
 
                 } else {
 
-                    o.setStatus(OrderStatus.VALIDATION_FAILED);
+                    order.setStatus(OrderStatus.VALIDATION_FAILED);
 
-                    processed.put(o.getId(), o);
+                    processed.put(order.getId(), order);
 
                     System.err.println(
-                            "Валидация не пройдена: " + o.getId()
+                            "Валидация не пройдена: " + order.getId()
                     );
                 }
             }

@@ -1,3 +1,10 @@
+package task;
+
+import task.consumer.OrderConsumer;
+import task.model.Order;
+import task.model.OrderTypeEnum;
+import task.producer.OrderProducer;
+
 import java.util.concurrent.*;
 import java.util.concurrent.ExecutionException;
 
@@ -6,16 +13,16 @@ public class Main {
         BlockingQueue<Order> queue = new LinkedBlockingQueue<>(5);
         ConcurrentHashMap<Long, Order> storage = new ConcurrentHashMap<>();
         OrderProducer producer = new OrderProducer(queue, 10);
-        OrderConsumer c1 =
+        OrderConsumer firstConsumer =
                 new OrderConsumer("Consumer-1", queue, storage);
-        OrderConsumer c2 =
+        OrderConsumer secondConsumer =
                 new OrderConsumer("Consumer-2", queue, storage);
 
         ExecutorService es = Executors.newFixedThreadPool(3);
         Future<?> producerFuture = es.submit(producer);
 
-        es.submit(c1);
-        es.submit(c2);
+        es.submit(firstConsumer);
+        es.submit(secondConsumer);
 
         producerFuture.get();
 

@@ -1,3 +1,7 @@
+package task.model;
+
+import task.annotation.Validate;
+import task.annotation.OrderType;
 import java.time.LocalDateTime;
 
 public class Order {
@@ -27,5 +31,5 @@ public class Order {
     public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }
     public OrderStatus getStatus() { return status; }
     public void setStatus(OrderStatus status) { this.status = status; }
-    @Override public String toString() { return "main.Order{id="+id+", type="+orderType+", status="+status+"}"; }
+    @Override public String toString() { return "main.task.model.Order{id="+id+", type="+orderType+", status="+status+"}"; }
 }

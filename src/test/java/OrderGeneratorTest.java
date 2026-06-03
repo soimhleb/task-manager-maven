@@ -1,5 +1,7 @@
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
+import task.generator.OrderGenerator;
+import task.model.Order;
 
 class OrderGeneratorTest {
     @Test
